@@ -161,8 +161,8 @@ export const workshop2027Strategy: Workshop = {
   },
   // The thank-you video runs on into the "book a call" offer, which sits further down the thank-you page.
   stepVideos: { thankYou: "1250231809", zoom: "1250231807" },
-  // PLACEHOLDER: Shane to supply the worksheet PDF (save it to public/workshops/ and set the path here).
-  worksheetHref: "",
+  // The blank workbook, exported from the workshop boards on Shane's Mac (~/Adobe MCPs/workshop-2027-boards/exports).
+  worksheetHref: "/workshops/2027-marketing-strategy-workbook.pdf",
   // The audience line Cormac put at the very top (Office Hours, 25 Nov 2026), in the site's own list of who we help.
   audience: "For IT business owners: MSPs, consultancies, cloud partners and software companies",
   // The title test from Office Hours (25–26 Nov 2026): the workshop's own name, and the outcome Shane said is "the
