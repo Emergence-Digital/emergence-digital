@@ -12,12 +12,12 @@ import { workshop2027Strategy as workshop } from "@/lib/workshops";
 // suggested at Office Hours (25 Nov 2026), since every extra page is a place to drop
 // off. The Stripe payment link redirects here with ?session_id=…, which
 // <MetaPurchase /> uses as the Purchase event ID. In order:
-// 1. the thank-you video and the worksheet,
+// 1. the thank-you video and the workbook,
 // 2. joining on Zoom (#zoom): the Zoom explainer in a smaller window beside the steps,
 //    which used to be their own page (/zoom, now a redirect here),
 // 3. the call offer (#book-a-call): the Pipeline Scale Plan VSL, then a form prefilled
 //    from the registration, which goes on to ./book (calendar) and then ./call-booked.
-// Videos and the worksheet come from workshops.ts; a blank ID hides that video.
+// Videos and the workbook come from workshops.ts; a blank ID hides that video.
 export const metadata: Metadata = {
   title: "You're Booked In — Emergence Digital",
   robots: { index: false, follow: false },
@@ -76,11 +76,11 @@ export default function WorkshopThankYouPage() {
               <FileText aria-hidden="true" className="w-7 h-7" />
             </span>
             <div className="flex-1">
-              <h2 className="font-serif text-2xl font-bold text-dark-green mb-2">Your workshop worksheet</h2>
+              <h2 className="font-serif text-2xl font-bold text-dark-green mb-2">Your workshop workbook</h2>
               <p className="text-muted leading-relaxed">
                 {workshop.worksheetHref
                   ? "Download it now and bring it along on the day. We'll work through it together."
-                  : "Worksheet download coming soon (Shane to supply the PDF)."}
+                  : "Workbook download coming soon (Shane to supply the PDF)."}
               </p>
             </div>
             {workshop.worksheetHref && (
