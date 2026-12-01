@@ -225,7 +225,7 @@ export const workshop2027Strategy: Workshop = {
     },
     {
       title: "The workshop workbook",
-      body: "Your ideal client, written down before the workshop ends. Download it as soon as you book, and we'll fill it in together on the day.",
+      body: "Your ideal client and your plan for 2027, written down before the workshop ends. Download it as soon as you book, and we'll fill it in together on the day.",
       image: "/services/digital-guides.webp",
       logos: ["pdf"],
     },
