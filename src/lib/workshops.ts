@@ -8,7 +8,7 @@
  *
  * The funnel: landing page form (/api/lead tags web:<slug>) → Stripe payment
  * link (email prefilled, GHL contact ID as client_reference_id) → thank-you (the
- * worksheet, joining on Zoom, then the optional call offer: the Pipeline Scale
+ * workbook, joining on Zoom, then the optional call offer: the Pipeline Scale
  * Plan VSL and a prefilled form) → book (calendar) → call-booked.
  * Stripe tells /api/stripe/webhook about each payment, which adds the paid tag
  * and gives the buyer a ticket to the Zoom Events event, so Zoom emails their
@@ -103,7 +103,7 @@ export interface Workshop {
    * beside the joining steps. Blank hides that video.
    */
   stepVideos: { thankYou: string; zoom: string };
-  /** The worksheet download, under /public. Blank shows a placeholder line instead of the button. */
+  /** The workbook download, under /public. Blank shows a placeholder line instead of the button. */
   worksheetHref: string;
   /** Who it's for, the first line on the landing page. */
   audience: string;
@@ -161,8 +161,8 @@ export const workshop2027Strategy: Workshop = {
   },
   // The thank-you video runs on into the "book a call" offer, which sits further down the thank-you page.
   stepVideos: { thankYou: "1250231809", zoom: "1250231807" },
-  // PLACEHOLDER: Shane to supply the worksheet PDF (save it to public/workshops/ and set the path here).
-  worksheetHref: "",
+  // The blank workbook, exported from the workshop boards on Shane's Mac (~/Adobe MCPs/workshop-2027-boards/exports).
+  worksheetHref: "/workshops/2027-marketing-strategy-workbook.pdf",
   // The audience line Cormac put at the very top (Office Hours, 25 Nov 2026), in the site's own list of who we help.
   audience: "For IT business owners: MSPs, consultancies, cloud partners and software companies",
   // The title test from Office Hours (25–26 Nov 2026): the workshop's own name, and the outcome Shane said is "the
@@ -206,12 +206,12 @@ export const workshop2027Strategy: Workshop = {
   ],
   // DRAFT from Shane's agenda (24 Nov 2026): two Claude skills, two templates and two decks, downloaded at the end of
   // the workshop. Skill, template and deck names are working names until Shane and the team settle them. The skills and
-  // templates scenes are SC.workshop in the Illustrator card library (~/Adobe MCPs/centurion-cards); the worksheet and
+  // templates scenes are SC.workshop in the Illustrator card library (~/Adobe MCPs/centurion-cards); the workbook and
   // replay cards borrow services library scenes.
   included: [
     {
       title: "Two Claude skills",
-      body: "Your ideal client profile, then a 2027 plan and deck built around it, drafted by Claude from your worksheet answers. Yours to download at the end of the workshop.",
+      body: "Your ideal client profile, then a 2027 plan and deck built around it, drafted by Claude from your workbook answers. Yours to download at the end of the workshop.",
       image: "/workshops/claude-skills.webp",
       features: ["ICP generator", "2027 plan builder"],
       logos: ["claude"],
@@ -224,8 +224,8 @@ export const workshop2027Strategy: Workshop = {
       logos: ["excel", "powerpoint"],
     },
     {
-      title: "The workshop worksheet",
-      body: "Your ideal client, written down before the workshop ends. Download it as soon as you book, and we'll fill it in together on the day.",
+      title: "The workshop workbook",
+      body: "Your ideal client and your plan for 2027, written down before the workshop ends. Download it as soon as you book, and we'll fill it in together on the day.",
       image: "/services/digital-guides.webp",
       logos: ["pdf"],
     },
@@ -268,7 +268,7 @@ export const workshop2027Strategy: Workshop = {
     {
       question: "What do I get with my seat?",
       answer:
-        "The worksheet as soon as you book. Two Claude skills, plus templates and decks for your plan, to download at the end of the workshop. And 48 hours to rewatch the recording.",
+        "The workbook as soon as you book. Two Claude skills, plus templates and decks for your plan, to download at the end of the workshop. And 48 hours to rewatch the recording.",
     },
     {
       question: "How much is it?",

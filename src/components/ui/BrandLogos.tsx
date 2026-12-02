@@ -1,6 +1,6 @@
 /**
  * Simple drawn versions of third-party app logos, for showing what you get (e.g. the workshop's Claude skills, Excel
- * templates, PowerPoint decks, PDF worksheet and replay). They use each brand's own colours rather than the site's
+ * templates, PowerPoint decks, PDF workbook and replay). They use each brand's own colours rather than the site's
  * theme tokens, so they read as those apps at a glance.
  */
 
